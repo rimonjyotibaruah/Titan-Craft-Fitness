@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-hairline: #E5E7EB;
+  --color-gold: #B45309;
+  --color-gold-crest: #C59B27;
+  --color-whatsapp: #16A34A;
+  --color-whatsapp-hover: #15803D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print stylesheet so users can cleanly print or save their digital trial pass as PDF */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-trial-pass,
+  #printable-trial-pass * {
+    visibility: visible;
+  }
+  #printable-trial-pass {
+    position: fixed;
+    left: 50%;
+    top: 2rem;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 440px;
+    border: 1px solid #0F172A !important;
+    box-shadow: none !important;
+  }
+}

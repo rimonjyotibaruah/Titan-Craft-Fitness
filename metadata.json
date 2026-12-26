@@ -1,0 +1,6 @@
+{
+  "name": "Titan Craft Fitness",
+  "description": "Local strength, cardio, and personal training gym in Charaideo, Assam. Mon-Sat 5:30 AM to 10:00 PM. Claim your 7-day free trial pass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
